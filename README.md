@@ -11,23 +11,19 @@ This Stardew Valley mod retextures seeds, starters, and saplings from over twent
 
 ---
 
-![d-changelog](https://github.com/7eventy7/Standardized-Seed-Sprites/assets/75962770/b2ca18c6-9e68-4b38-a39a-935e5cb61e3b)
+[![changelog](https://github.com/7eventy7/Standardized-Seed-Sprites/assets/75962770/b2ca18c6-9e68-4b38-a39a-935e5cb61e3b)](https://github.com/7eventy7/Standardized-Seed-Sprites/blob/main/CHANGELOG.md)
 
 ### Check out what has been added or changed from every single version!
 
-> [Changelog](https://github.com/7eventy7/Standardized-Seed-Sprites/blob/main/CHANGELOG.md)
-
 ---
 
-![d-gallery](https://github.com/7eventy7/Standardized-Seed-Sprites/assets/75962770/11a43a02-c07a-46bb-adcb-0722bbf0a35c)
+[![gallery](https://github.com/7eventy7/Standardized-Seed-Sprites/assets/75962770/11a43a02-c07a-46bb-adcb-0722bbf0a35c)](https://github.com/7eventy7/Standardized-Seed-Sprites/blob/main/GALLERY.md)
 
 ### References of the config options, and comparisons of the different styles!
 
-> [Image Gallery](https://github.com/7eventy7/Standardized-Seed-Sprites/blob/main/GALLERY.md)
-
 ---
 
-![d-configuration](https://github.com/7eventy7/Standardized-Seed-Sprites/assets/75962770/66cfa596-b3f9-4c3f-945b-36c4107ca268)
+![configuration](https://github.com/7eventy7/Standardized-Seed-Sprites/assets/75962770/66cfa596-b3f9-4c3f-945b-36c4107ca268)
 
 ### 6 seed packet variant options:
 - **(Sensible)** Sleeves / Satchels / Stashes
@@ -137,11 +133,9 @@ Additionally Supported Languages:
 
 ---
 
-![d-credits](https://github.com/7eventy7/Standardized-Seed-Sprites/assets/75962770/505d6df6-a822-4340-a8a3-b5ea8c853b95)
+[![Credits](https://github.com/7eventy7/Standardized-Seed-Sprites/assets/75962770/505d6df6-a822-4340-a8a3-b5ea8c853b95)](https://github.com/7eventy7/Standardized-Seed-Sprites/blob/main/CREDITS.md)
 
 ### All the wonderful individuals that helped contribute to this mod in some way!
-
-> [Credits](https://github.com/7eventy7/Standardized-Seed-Sprites/blob/main/CREDITS.md)
 
 ---
 
@@ -151,8 +145,9 @@ Additionally Supported Languages:
 - [Bonster's Crops Restyled](https://www.nexusmods.com/stardewvalley/mods/24864)
 - [Passable Crops](https://www.nexusmods.com/stardewvalley/mods/15223)
 
+---
 
-
+#### Footnotes
 > Please submit any issues, feedback, suggestions, or mods you would like to see support added for.
 >
 > It helps me improve the mod immensely!
